@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    100deg,
+    hsl(224, 72%, 65%) 5%,
+    hsl(273, 50%, 24%) 95%
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  color: white;
+  margin-top: 30px;
+  text-shadow: 0 0 10px rgb(0, 0, 0);
+}
+.input {
+  margin-top: 79px;
+  display: flex;
+}
+
+.input input {
+  width: 320px;
+  height: 45px;
+  border: none;
+  outline: none;
+  padding-left: 12px;
+  font-size: 18px;
+}
+
+.input button {
+  width: 50px;
+  border: none;
+  background: white;
+  color: #5a1485;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.todo {
+  width: 370px;
+  height: 50px;
+  background: white;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo p {
+  margin-left: 15px;
+  font-size: 18px;
+  color: #555;
+}
+.todo div {
+  display: flex;
+}
+
+.check {
+  width: 45px;
+  height: 50px;
+  background: #4f7fd1;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.delete {
+  width: 45px;
+  height: 50px;
+  background: #5a1485;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.workler {
+  margin-top: 90px;
+}
